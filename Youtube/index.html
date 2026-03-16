@@ -1,0 +1,556 @@
+<!DOCTYPE html>
+<html>
+    <head>
+      <title>Youtube Clone</title>
+      <link rel="preconnect" href="https://fonts.googleapis.com"> 
+      <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin> 
+      <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+      <link rel="stylesheet" href="css/styles.css">
+    </head>
+    <body>
+
+      <header class="header">
+    <input type="checkbox" id="theme-toggle" style="display: none;">
+    <section class="upper-part">
+          <div class="left">
+            <img id="hamburger" src="Icons/hamburger.png">
+            <img id="youtube-logo" src="Icons/youtube_logo.png">
+          </div>
+          <div class="middle">
+            <input id="search-textbox" type="text" placeholder="Search"/>
+            <button id="search-button">
+              <img id="search-icon" src="Icons/search.png">
+              <div class="search-hidden">Search</div>
+            </button>
+            <button id="voice-button">
+              <img id="voice-icon" src="Icons/voice_search.png">
+              <div class="voice-hidden">Search with your voice</div>
+            </button>
+          </div>
+          <div class="right">
+            <button id="create-button">
+              <img id="create" src="Icons/create.png" />
+              <div class="create-hidden">Create</div>
+            </button>
+            <button id="notifications-button">
+              <img id="bell" src="Icons/bell.png" />
+              <div class="notification-hidden">Notifications</div>
+            </button>
+            <img id="channel-profile-pic" src="ProfilePictures/mk.jpg">
+          </div>
+        </section>
+        <section class="lower-part">
+          <div>All</div>
+          <div>Podcasts</div>
+          <div>Music</div>
+          <div>Apple</div>
+          <div>Mixes</div>
+          <div>Portable communication devices</div>
+          <div>AI</div>
+          <div>Prices</div>
+          <div>NBA</div>
+          <div>Sketch comedy</div>
+          <div>Cars</div>
+          <div>Recently uploaded</div>
+          <div>Watched</div>
+          <div>New to you</div>
+          <div><img id="next-icon" src="Icons/next.png"></div>
+        </section>
+      </header>
+      <nav class="sidebar">
+        <div class="first-item-list">
+          <div>
+            <img id="home-icon" src="Icons/homepage.png" />
+            <p>Home</p>
+          </div>
+          <div>
+            <img id="explore-icon" src="Icons/explore.png" />
+            <p>Explore</p>
+          </div>
+          <div>
+            <img id="shorts-icon" src="Icons/shorts.png" />
+            <p>Shorts</p>
+          </div>
+          <div>
+            <img id="subscription-icon" src="Icons/subscription.png" />
+            <p>Subscriptions</p>
+          </div>
+        </div>
+        <div class="second-item-list">
+          <div>
+            <img id="library-icon" src="Icons/library.png" />
+            <p>Library</p>
+          </div>
+          <div>
+            <img id="history-icon" src="Icons/history.png" />
+            <p>History</p>
+          </div>
+          <div>
+            <img id="videos-icon" src="Icons/your_videos.png" />
+            <p>Your Videos</p>
+          </div>
+          <div>
+            <img id="watch-later-icon" src="Icons/watch_later.png" />
+            <p>Watch later</p>
+          </div>
+          <div>
+            <img id="most-watched-icon"  src="Icons/playlist.png" />
+            <a href="play.html">Playlists</a>
+          </div>
+          <div>
+            <img id="show-more-icon" src="Icons/more.png" />
+            <p>Show more</p>
+          </div>
+        </div>
+        <div class="third-item-list">
+          <h3>SUBSCRIPTIONS</h3>
+          <div>
+            <img id="mkbhd-logo" src="ProfilePictures/Marques Brownlee.jpg" />
+            <p>MKBHD</p>
+          </div>
+          <div>
+            <img id="browse-icon" src="Icons/browse.png" />
+            <p>Browse channels</p>
+          </div>
+        </div>
+        <div class="fourth-item-list">
+          <h3>EXPLORE</h3>
+          <div>
+            <img id="gaming-icon" src="Icons/game-controller.png" />
+            <p>Gaming</p>
+          </div>
+          <div>
+            <img id="sports-icon" src="Icons/trophy.png" />
+            <p>Sports</p>
+          </div>
+        </div>
+        <div class="fifth-item-list">
+          <h3>MORE FROM YOUTUBE</h3>
+          <div>
+            <img id="youtube-icon" src="Icons/youtube-sidebar.png" />
+            <p>YouTube Premium</p>
+          </div>
+          <div>
+            <img id="creator-studio-icon" src="Icons/youtube_studio.png" />
+            <p>Creator Studio</p>
+          </div>
+          <div>
+            <img id="youtube-music-icon" src="Icons/youtube_music.png" />
+            <p>YouTube Music</p>
+          </div>
+          <div>
+            <img id="youtube-kids-icon" src="Icons/youtube_kids.png" />
+            <p>Youtube Kids</p>
+          </div>
+          <div>
+            <img id="youtube-tv-icon" src="Icons/youtube_tv.png" />
+            <p>YouTube TV</p>
+          </div>
+        </div>
+        <div class="sixth-item-list">
+          <div>
+            <img id="settings-icon" src="Icons/settings.png" />
+            <p>Settings</p>
+          </div>
+          <div>
+            <img id="report-icon" src="Icons/report.png" />
+            <p>Report history</p>
+          </div>
+          <div>
+            <img id="help-icon" src="Icons/help.png" />
+            <p>Help</p>
+          </div>
+          <div>
+            <img id="feedback-icon" src="Icons/feedback.png" />
+            <p>Send feedback</p>
+          </div>
+        </div>
+        <div class="sidebar-footer">
+          <div><p>About Press Copyright</p>
+          <p>Contact us Creators</p>
+          <p>Advertise Developers</p>
+          </div>
+          <div><p>Terms Privacy Policy & Safety</p>
+          <p>How YouTube works</p>
+          <p>Test new features</p></div>
+          <div class="copyright-info">
+            <img id="copyright" src="Icons/copyright.png" />
+            <span>2022 Google LLC</span>
+          </div>
+        </div>
+      </nav>
+      <section class="videos-list">
+
+
+
+
+
+        <div class="video-preview">
+          <div class="thumbnail">
+            <div class="video-time">8:30</div>
+            <img class="video-thumbnail" src="Thumbnails/Marques Brownlee.jpg"/>
+          </div>
+          <div class="video-info">
+            <div class="channel-logo-section">
+              <img class="channel-logo" src="ProfilePictures/Marques Brownlee.jpg" />
+            </div>
+            <div class="video-title-stats">
+              <div class="video-title">
+Google Pixel 10A Impressions: (Never) Seen This Before</div>
+              <div class="channel-name">Marques Brownlee</div>
+              <div class="views">2M views &#183; 12 Days Ago</div>
+            </div>
+          </div>
+        </div>
+        <div class="video-preview">
+          <div class="thumbnail">
+            <div class="video-time">8:30</div>
+            <img class="video-thumbnail" src="Thumbnails/Marques Brownlee.jpg"/>
+          </div>
+          <div class="video-info">
+            <div class="channel-logo-section">
+              <img class="channel-logo" src="ProfilePictures/Marques Brownlee.jpg" />
+            </div>
+            <div class="video-title-stats">
+              <div class="video-title">
+Google Pixel 10A Impressions: (Never) Seen This Before</div>
+              <div class="channel-name">Marques Brownlee</div>
+              <div class="views">2M views &#183; 12 Days Ago</div>
+            </div>
+          </div>
+        </div>
+        <div class="video-preview">
+          <div class="thumbnail">
+            <div class="video-time">8:30</div>
+            <img class="video-thumbnail" src="Thumbnails/Marques Brownlee.jpg"/>
+          </div>
+          <div class="video-info">
+            <div class="channel-logo-section">
+              <img class="channel-logo" src="ProfilePictures/Marques Brownlee.jpg" />
+            </div>
+            <div class="video-title-stats">
+              <div class="video-title">
+Google Pixel 10A Impressions: (Never) Seen This Before</div>
+              <div class="channel-name">Marques Brownlee</div>
+              <div class="views">2M views &#183; 12 Days Ago</div>
+            </div>
+          </div>
+        </div>
+        <div class="video-preview">
+          <div class="thumbnail">
+            <div class="video-time">8:30</div>
+            <img class="video-thumbnail" src="Thumbnails/Marques Brownlee.jpg"/>
+          </div>
+          <div class="video-info">
+            <div class="channel-logo-section">
+              <img class="channel-logo" src="ProfilePictures/Marques Brownlee.jpg" />
+            </div>
+            <div class="video-title-stats">
+              <div class="video-title">
+Google Pixel 10A Impressions: (Never) Seen This Before</div>
+              <div class="channel-name">Marques Brownlee</div>
+              <div class="views">2M views &#183; 12 Days Ago</div>
+            </div>
+          </div>
+        </div>
+        <div class="video-preview">
+          <div class="thumbnail">
+            <div class="video-time">8:30</div>
+            <img class="video-thumbnail" src="Thumbnails/Marques Brownlee.jpg"/>
+          </div>
+          <div class="video-info">
+            <div class="channel-logo-section">
+              <img class="channel-logo" src="ProfilePictures/Marques Brownlee.jpg" />
+            </div>
+            <div class="video-title-stats">
+              <div class="video-title">
+Google Pixel 10A Impressions: (Never) Seen This Before</div>
+              <div class="channel-name">Marques Brownlee</div>
+              <div class="views">2M views &#183; 12 Days Ago</div>
+            </div>
+          </div>
+        </div>
+        <div class="video-preview">
+          <div class="thumbnail">
+            <div class="video-time">8:30</div>
+            <img class="video-thumbnail" src="Thumbnails/Marques Brownlee.jpg"/>
+          </div>
+          <div class="video-info">
+            <div class="channel-logo-section">
+              <img class="channel-logo" src="ProfilePictures/Marques Brownlee.jpg" />
+            </div>
+            <div class="video-title-stats">
+              <div class="video-title">
+Google Pixel 10A Impressions: (Never) Seen This Before</div>
+              <div class="channel-name">Marques Brownlee</div>
+              <div class="views">2M views &#183; 12 Days Ago</div>
+            </div>
+          </div>
+        </div>
+            <div class="video-preview">
+          <div class="thumbnail">
+            <div class="video-time">8:30</div>
+            <img class="video-thumbnail" src="Thumbnails/Marques Brownlee.jpg"/>
+          </div>
+          <div class="video-info">
+            <div class="channel-logo-section">
+              <img class="channel-logo" src="ProfilePictures/Marques Brownlee.jpg" />
+            </div>
+            <div class="video-title-stats">
+              <div class="video-title">
+Google Pixel 10A Impressions: (Never) Seen This Before</div>
+              <div class="channel-name">Marques Brownlee</div>
+              <div class="views">2M views &#183; 12 Days Ago</div>
+            </div>
+          </div>
+        </div>
+          <div class="video-preview">
+          <div class="thumbnail">
+            <div class="video-time">8:30</div>
+            <img class="video-thumbnail" src="Thumbnails/Marques Brownlee.jpg"/>
+          </div>
+          <div class="video-info">
+            <div class="channel-logo-section">
+              <img class="channel-logo" src="ProfilePictures/Marques Brownlee.jpg" />
+            </div>
+            <div class="video-title-stats">
+              <div class="video-title">
+Google Pixel 10A Impressions: (Never) Seen This Before</div>
+              <div class="channel-name">Marques Brownlee</div>
+              <div class="views">2M views &#183; 12 Days Ago</div>
+            </div>
+          </div>
+        </div>
+        <div class="video-preview">
+          <div class="thumbnail">
+            <div class="video-time">8:30</div>
+            <img class="video-thumbnail" src="Thumbnails/Marques Brownlee.jpg"/>
+          </div>
+          <div class="video-info">
+            <div class="channel-logo-section">
+              <img class="channel-logo" src="ProfilePictures/Marques Brownlee.jpg" />
+            </div>
+            <div class="video-title-stats">
+              <div class="video-title">
+Google Pixel 10A Impressions: (Never) Seen This Before</div>
+              <div class="channel-name">Marques Brownlee</div>
+              <div class="views">2M views &#183; 12 Days Ago</div>
+            </div>
+          </div>
+        </div>
+
+
+      </section>
+
+
+
+
+      <section class="shorts-section">
+        <div class="top-section">
+          <div class="shorts-logo-section">
+            <img class="shorts-logo" src="Icons/shorts_colored.png" />
+            <h2>Shorts</h2>
+          </div>
+          <img class="cross-icon" src="Icons/cross.png" />
+        </div>
+        <div class="shorts-list">
+          <div class="short-card">
+            <img class="short-thumbnail" src="Thumbnails/mkbhd2.jpg" />
+            <h3 class="short-title"><span>PSA: You look like this</span></h3>
+            <div class="short-stats"><span>3.4M views</span></div>
+          </div>
+          <div class="short-card">
+            <img class="short-thumbnail" src="Thumbnails/mkbhd2.jpg" />
+            <h3 class="short-title"><span>PSA: You look like this</span></h3>
+            <div class="short-stats"><span>3.4M views</span></div>
+          </div>
+          <div class="short-card">
+            <img class="short-thumbnail" src="Thumbnails/mkbhd2.jpg" />
+            <h3 class="short-title"><span>PSA: You look like this</span></h3>
+            <div class="short-stats"><span>3.4M views</span></div>
+          </div>
+          <div class="short-card">
+            <img class="short-thumbnail" src="Thumbnails/mkbhd2.jpg" />
+            <h3 class="short-title"><span>PSA: You look like this</span></h3>
+            <div class="short-stats"><span>3.4M views</span></div>
+          </div>
+          <div class="short-card">
+            <img class="short-thumbnail" src="Thumbnails/mkbhd2.jpg" />
+            <h3 class="short-title"><span>PSA: You look like this</span></h3>
+            <div class="short-stats"><span>3.4M views</span></div>
+          </div>
+          <div class="short-card">
+            <img class="short-thumbnail" src="Thumbnails/mkbhd2.jpg" />
+            <h3 class="short-title"><span>PSA: You look like this</span></h3>
+            <div class="short-stats"><span>3.4M views</span></div>
+          </div>
+          <div class="short-card">
+            <img class="short-thumbnail" src="Thumbnails/mkbhd2.jpg" />
+            <h3 class="short-title"><span>PSA: You look like this</span></h3>
+            <div class="short-stats"><span>3.4M views</span></div>
+          </div>
+          <div class="short-card">
+            <img class="short-thumbnail" src="Thumbnails/mkbhd2.jpg" />
+            <h3 class="short-title"><span>PSA: You look like this</span></h3>
+            <div class="short-stats"><span>3.4M views</span></div>
+          </div>
+        </div>
+        <div class="more-shorts">
+          <img class="more-icon" src="Icons/more.png" />
+        </div>
+      </section>
+
+
+
+
+
+      <section class="videos-list">
+        
+        <div class="video-preview">
+          <div class="thumbnail">
+            <div class="video-time">8:30</div>
+            <img class="video-thumbnail" src="Thumbnails/Marques Brownlee.jpg"/>
+          </div>
+          <div class="video-info">
+            <div class="channel-logo-section">
+              <img class="channel-logo" src="ProfilePictures/Marques Brownlee.jpg" />
+            </div>
+            <div class="video-title-stats">
+              <div class="video-title">
+Google Pixel 10A Impressions: (Never) Seen This Before</div>
+              <div class="channel-name">Marques Brownlee</div>
+              <div class="views">2M views &#183; 12 Days Ago</div>
+            </div>
+          </div>
+        </div>
+        <div class="video-preview">
+          <div class="thumbnail">
+            <div class="video-time">8:30</div>
+            <img class="video-thumbnail" src="Thumbnails/Marques Brownlee.jpg"/>
+          </div>
+          <div class="video-info">
+            <div class="channel-logo-section">
+              <img class="channel-logo" src="ProfilePictures/Marques Brownlee.jpg" />
+            </div>
+            <div class="video-title-stats">
+              <div class="video-title">
+Google Pixel 10A Impressions: (Never) Seen This Before</div>
+              <div class="channel-name">Marques Brownlee</div>
+              <div class="views">2M views &#183; 12 Days Ago</div>
+            </div>
+          </div>
+        </div>
+        <div class="video-preview">
+          <div class="thumbnail">
+            <div class="video-time">8:30</div>
+            <img class="video-thumbnail" src="Thumbnails/Marques Brownlee.jpg"/>
+          </div>
+          <div class="video-info">
+            <div class="channel-logo-section">
+              <img class="channel-logo" src="ProfilePictures/Marques Brownlee.jpg" />
+            </div>
+            <div class="video-title-stats">
+              <div class="video-title">
+Google Pixel 10A Impressions: (Never) Seen This Before</div>
+              <div class="channel-name">Marques Brownlee</div>
+              <div class="views">2M views &#183; 12 Days Ago</div>
+            </div>
+          </div>
+        </div>
+        <div class="video-preview">
+          <div class="thumbnail">
+            <div class="video-time">8:30</div>
+            <img class="video-thumbnail" src="Thumbnails/Marques Brownlee.jpg"/>
+          </div>
+          <div class="video-info">
+            <div class="channel-logo-section">
+              <img class="channel-logo" src="ProfilePictures/Marques Brownlee.jpg" />
+            </div>
+            <div class="video-title-stats">
+              <div class="video-title">
+Google Pixel 10A Impressions: (Never) Seen This Before</div>
+              <div class="channel-name">Marques Brownlee</div>
+              <div class="views">2M views &#183; 12 Days Ago</div>
+            </div>
+          </div>
+        </div>
+        <div class="video-preview">
+          <div class="thumbnail">
+            <div class="video-time">8:30</div>
+            <img class="video-thumbnail" src="Thumbnails/Marques Brownlee.jpg"/>
+          </div>
+          <div class="video-info">
+            <div class="channel-logo-section">
+              <img class="channel-logo" src="ProfilePictures/Marques Brownlee.jpg" />
+            </div>
+            <div class="video-title-stats">
+              <div class="video-title">
+Google Pixel 10A Impressions: (Never) Seen This Before</div>
+              <div class="channel-name">Marques Brownlee</div>
+              <div class="views">2M views &#183; 12 Days Ago</div>
+            </div>
+          </div>
+        </div>
+        <div class="video-preview">
+          <div class="thumbnail">
+            <div class="video-time">8:30</div>
+            <img class="video-thumbnail" src="Thumbnails/Marques Brownlee.jpg"/>
+          </div>
+          <div class="video-info">
+            <div class="channel-logo-section">
+              <img class="channel-logo" src="ProfilePictures/Marques Brownlee.jpg" />
+            </div>
+            <div class="video-title-stats">
+              <div class="video-title">
+Google Pixel 10A Impressions: (Never) Seen This Before</div>
+              <div class="channel-name">Marques Brownlee</div>
+              <div class="views">2M views &#183; 12 Days Ago</div>
+            </div>
+          </div>
+        </div>
+        <div class="video-preview">
+          <div class="thumbnail">
+            <div class="video-time">8:30</div>
+            <img class="video-thumbnail" src="Thumbnails/Marques Brownlee.jpg"/>
+          </div>
+          <div class="video-info">
+            <div class="channel-logo-section">
+              <img class="channel-logo" src="ProfilePictures/Marques Brownlee.jpg" />
+            </div>
+            <div class="video-title-stats">
+              <div class="video-title">
+Google Pixel 10A Impressions: (Never) Seen This Before</div>
+              <div class="channel-name">Marques Brownlee</div>
+              <div class="views">2M views &#183; 12 Days Ago</div>
+            </div>
+          </div>
+        </div>
+        <div class="video-preview">
+          <div class="thumbnail">
+            <div class="video-time">8:30</div>
+            <img class="video-thumbnail" src="Thumbnails/Marques Brownlee.jpg"/>
+          </div>
+          <div class="video-info">
+            <div class="channel-logo-section">
+              <img class="channel-logo" src="ProfilePictures/Marques Brownlee.jpg" />
+            </div>
+            <div class="video-title-stats">
+              <div class="video-title">
+Google Pixel 10A Impressions: (Never) Seen This Before</div>
+              <div class="channel-name">Marques Brownlee</div>
+              <div class="views">2M views &#183; 12 Days Ago</div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </body>
+</html>
+
+
+<body>
+    <input type="checkbox" id="theme-toggle" style="display: none;">
+
+    <label for="theme-toggle" class="floating-toggle-btn">
+        Dark / Light
+    </label>
+</body>
